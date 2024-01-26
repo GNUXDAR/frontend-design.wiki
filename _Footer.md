@@ -1,0 +1,1 @@
+![foot](https://github.com/GNUXDAR/Actecnology/assets/6179849/a62805bd-0498-44d8-ad21-6406d9775c6d)
