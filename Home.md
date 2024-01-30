@@ -1,8 +1,8 @@
 # Welcome to the frontend-design wiki!
 Acá volcare todo lo que pueda sobre el tema del diseño web, todo lo que aprenda sobre el diseño web, relacinado con HTML, CSS, CSV y cualquier cosa referente al diseño web, en el caso de js crearia una referencia al repositorio correspondiente, mi idea es tener anotaciones HTML para desarrolladores web proporcionar una descripción general sólida para los desarrolladores, desde HTML de nivel principiante hasta experto. Enjoy!
 
-## Aprender HTML
-## Descripción general de HTML
+## [Aprender HTML](https://github.com/GNUXDAR/frontend-design/wiki/Aprender-HTML)
+## [Descripción general de HTML](https://github.com/GNUXDAR/frontend-design/wiki/Descripci%C3%B3n-General)
 ## Estructura del Documento
 ## Metadata
 ## HTML Semántico
