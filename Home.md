@@ -3,7 +3,7 @@ Acá volcare todo lo que pueda sobre el tema del diseño web, todo lo que aprend
 
 ## [Aprender HTML](https://github.com/GNUXDAR/frontend-design/wiki/Aprender-HTML)
 ## [Descripción general de HTML](https://github.com/GNUXDAR/frontend-design/wiki/Descripci%C3%B3n-General)
-## Estructura del Documento
+## [Estructura del Documento](https://github.com/GNUXDAR/frontend-design/wiki/Estructura-del-Documento)
 ## Metadata
 ## HTML Semántico
 ## Headings and sections
