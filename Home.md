@@ -5,8 +5,8 @@ Acá volcare todo lo que pueda sobre el tema del diseño web, todo lo que aprend
 ## [Descripción general de HTML](https://github.com/GNUXDAR/frontend-design/wiki/Descripci%C3%B3n-General)
 ## [Estructura del Documento](https://github.com/GNUXDAR/frontend-design/wiki/Estructura-del-Documento)
 ## [Metadata](https://github.com/GNUXDAR/frontend-design/wiki/Metadata)
-## HTML Semántico
-## Headings and sections
+## [HTML Semántico](https://github.com/GNUXDAR/frontend-design/wiki/HTML-Sem%C3%A1ntico)
+## [Heading and sections](https://github.com/GNUXDAR/frontend-design/wiki/_new#jerarqu%C3%ADa-y-uso-conjunto)
 ## Attributes
 ## Text basics
 ## Links
