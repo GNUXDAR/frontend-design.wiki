@@ -1,4 +1,4 @@
-## Envabezados y Secciones
+## Encabezados y Secciones
 
 Los encabezados y las secciones son dos conceptos importantes en HTML que se utilizan para estructurar y organizar el contenido de una página web de manera semántica y accesible.
 
