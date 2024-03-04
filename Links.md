@@ -1,5 +1,7 @@
 Los enlaces, también conocidos como hipervínculos, son elementos fundamentales en HTML que permiten a los usuarios navegar entre diferentes páginas web y recursos en línea. Aquí hay un ejemplo básico de cómo crear un enlace en HTML:
 
+![link](https://i.postimg.cc/PrfmK8nf/attributes.png)
+
 ```html
 <a href="https://arturocabrera.com">Texto del enlace</a>
 ```
