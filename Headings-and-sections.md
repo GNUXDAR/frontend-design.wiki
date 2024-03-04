@@ -172,8 +172,8 @@ Es importante utilizar los elementos de manera semántica y correcta, establecie
 
 Utilizar adecuadamente los encabezados y las secciones en HTML proporciona una estructura clara y coherente a tu página web, mejorando la accesibilidad y la experiencia del usuario.
 
-### Encabezados: <h1>-<h6>
+### Encabezados: `<h1>`-`<h6>`
 
-Hay seis elementos de encabezado de sección: <h1>, <h2>, <h3>, <h4>, <h5> y <h6>. Cada uno representa uno de los seis niveles de encabezados de sección, donde <h1> es el nivel más alto o más importante y <h6> el más bajo.
+Hay seis elementos de encabezado de sección: `<h1>`, `<h2>`, `<h3>`, `<h4>`, `<h5>` y `<h6>`. Cada uno representa uno de los seis niveles de encabezados de sección, donde `<h1>` es el nivel más alto o más importante y `<h6>` el más bajo.
 
-Cuando un encabezado se anida en el banner de un documento <header>, es el encabezado de la aplicación o el sitio. Cuando se anida en <main>, ya sea que esté anidado o no dentro de una <header> en <main>, es el encabezado para esa página, no todo el sitio. Cuando se anida en <article> o <section>, es el encabezado de esa subsección de la página.
+Cuando un encabezado se anida en el banner de un documento `<header>`, es el encabezado de la aplicación o el sitio. Cuando se anida en `<main>`, ya sea que esté anidado o no dentro de una `<header>` en `<main>`, es el encabezado para esa página, no todo el sitio. Cuando se anida en `<article>` o `<section>`, es el encabezado de esa subsección de la página.
