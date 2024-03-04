@@ -108,3 +108,40 @@ se envian con los parametros en la URL
 ```
 
 ó el value del option
+
+### input
+
+El elemento `<input>` en HTML es extremadamente versátil y puede tener una variedad de atributos que controlan su comportamiento y apariencia. Aquí tienes una lista de algunos de los atributos más comunes que se pueden usar con el elemento `<input>`:
+
+1. **`type`**: Especifica el tipo de control de entrada que se va a crear. Algunos valores comunes incluyen:
+   - `text`: Un campo de texto de una sola línea.
+   - `password`: Un campo de texto donde los caracteres ingresados están ocultos.
+   - `checkbox`: Una casilla de verificación.
+   - `radio`: Un botón de opción.
+   - `submit`: Un botón para enviar el formulario.
+   - `button`: Un botón genérico.
+   - `file`: Un control para seleccionar un archivo para cargar.
+   - `email`: Un campo de entrada para direcciones de correo electrónico.
+   - `number`: Un campo de entrada para números.
+   - `date`: Un campo de entrada para fechas.
+   - `url`: Un campo de entrada para direcciones URL.
+
+2. **`name`**: El nombre del control de entrada, que se usa cuando se envía el formulario al servidor para identificar el valor del campo.
+
+3. **`value`**: El valor inicial del control de entrada. Para los botones de opción (`radio` y `checkbox`), representa el valor enviado al servidor si el control está marcado.
+
+4. **`placeholder`**: Un texto de marcador de posición que se muestra en el control de entrada cuando está vacío, proporcionando una pista al usuario sobre qué tipo de información debe ingresar.
+
+5. **`required`**: Indica que el campo de entrada es obligatorio y no se puede enviar el formulario sin completarlo.
+
+6. **`disabled`**: Deshabilita el control de entrada, lo que impide que el usuario lo modifique o envíe su valor.
+
+7. **`readonly`**: Hace que el campo de entrada sea de solo lectura, lo que significa que el usuario puede ver su valor pero no puede editarlo.
+
+8. **`autofocus`**: Hace que el control de entrada obtenga automáticamente el foco cuando se carga la página.
+
+9. **`autocomplete`**: Controla si el navegador debe completar automáticamente los campos de entrada basándose en entradas anteriores del usuario.
+
+10. **`min`, `max`, `step`**: Estos atributos se utilizan con campos de entrada numéricos (`number`) para especificar el rango y el paso permitidos para los valores ingresados.
+
+Estos son solo algunos de los atributos más comunes que se pueden utilizar con el elemento `<input>`. Dependiendo del tipo de control de entrada y de los requisitos específicos del formulario, pueden existir otros atributos disponibles. Es importante leer la documentación oficial de HTML para obtener una lista completa de atributos y sus usos.
