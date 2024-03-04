@@ -4,7 +4,7 @@ Los encabezados y las secciones son dos conceptos importantes en HTML que se uti
 
 ### Estructura del documento
 
-Este módulo comienza con <header> y <footer>, ya que son únicos, ya que solo a veces son elementos de referencia o de "secciones". Abordaremos el elemento de sección "tiempo completo" analizando los diseños de página más comunes:
+Este módulo comienza con `<header>` y `<footer>`, ya que son únicos, ya que solo a veces son elementos de referencia o de "secciones". Abordaremos el elemento de sección "tiempo completo" analizando los diseños de página más comunes:
 
 ![header](https://i.postimg.cc/15tf1szs/a-layout-a-header-three-31026f6b6c4b4-856.png)
 
@@ -52,7 +52,7 @@ El elemento `<header>` se utiliza para representar el encabezado de una sección
 ```
 ### Sitio (`<footer>`)
 
-Para codificar el piue de página de un sitio.
+Para codificar el pie de página de un sitio.
 
 ```html
 <footer>
