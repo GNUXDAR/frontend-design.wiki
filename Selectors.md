@@ -242,7 +242,7 @@ Aquí tienes algunos ejemplos de selectores compuestos:
 
    ```css
    .destacado p {
-       /* Estilos aplicados a todos los elementos <p> que tienen la clase "destacado" */
+       /* Estilos aplicados a todos los elementos <p> que son descendientes de un elemento con la clase "destacado". */
    }
    ```
 
