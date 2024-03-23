@@ -2,7 +2,7 @@
 Acá volcare todo lo que pueda sobre el tema del diseño web, todo lo que aprenda sobre el diseño web, relacinado con HTML, CSS, CSV y cualquier cosa referente al diseño web, en el caso de js crearia una referencia al repositorio correspondiente, mi idea es tener anotaciones HTML para desarrolladores, desde HTML y CSS de nivel principiante hasta experto. Enjoy!
 
 ## [Aprender HTML](https://github.com/GNUXDAR/frontend-design/wiki/Aprender-HTML)
-## [Descripción general de HTML](https://github.com/GNUXDAR/frontend-design/wiki/Descripci%C3%B3n-General)
+## [Descripción general de HTML](https://github.com/GNUXDAR/frontend-design/wiki/Descripci%C3%B3n-General-de-HTML)
 ## [Estructura del Documento](https://github.com/GNUXDAR/frontend-design/wiki/Estructura-del-Documento)
 ## [Metadata](https://github.com/GNUXDAR/frontend-design/wiki/Metadata)
 ## [HTML Semántico](https://github.com/GNUXDAR/frontend-design/wiki/HTML-Sem%C3%A1ntico)
