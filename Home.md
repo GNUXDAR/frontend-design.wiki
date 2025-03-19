@@ -47,3 +47,28 @@ Acá volcare todo lo que pueda sobre el tema del diseño web, todo lo que aprend
 ## Filters
 ## Blend Modes
 ## Lists
+
+### 📹 Vídeos en mi [canal de Youtube](https://youtube.com/gnuxdar?sub_confirmation=1) 📹 
+
+<a href='https://www.youtube.com/watch?v=0rDo5ggScUk&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=4' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/0rDo5ggScUk/mqdefault.jpg' alt='Primeros Pasos para Crear tu Propia Página Web' />
+</a>
+<a href='https://www.youtube.com/watch?v=qpmCTrf2_a8&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=5' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/qpmCTrf2_a8/mqdefault.jpg' alt='Conceptos basicos de html' />
+</a>
+<a href='https://www.youtube.com/watch?v=JXd7jNpHAOI&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=6' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/JXd7jNpHAOI/mqdefault.jpg' alt='Atributos, Entidades, Semántica y Más' />
+</a>
+<a href='https://www.youtube.com/watch?v=ZzifDhZwQKI&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=7' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/ZzifDhZwQKI/mqdefault.jpg' alt='Hipervinculos o Enlaces' />
+</a>
+<a href='https://www.youtube.com/watch?v=LJ3RlkDWm_Y&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=8' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/LJ3RlkDWm_Y/mqdefault.jpg' alt='Etiquetas HTML que No Sabías que necesitabas (Formateo de texto avanzado)' />
+</a>
+<a href='https://www.youtube.com/watch?v=wbKi8IWxZMg&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=9' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/wbKi8IWxZMg/mqdefault.jpg' alt='Crea Tu Primer Proyecto (básico) HTML Desde Cero' />
+</a>
+<a href='https://www.youtube.com/watch?v=4SjwCel2MUA&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=10' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/4SjwCel2MUA/mqdefault.jpg' alt='Estructura de HTML ¡Crea tu primera página web!' />
+</a>
+
