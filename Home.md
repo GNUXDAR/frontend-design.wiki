@@ -71,4 +71,6 @@ Acá volcare todo lo que pueda sobre el tema del diseño web, todo lo que aprend
 <a href='https://www.youtube.com/watch?v=4SjwCel2MUA&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=10' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/4SjwCel2MUA/mqdefault.jpg' alt='Estructura de HTML ¡Crea tu primera página web!' />
 </a>
-
+<a href='https://www.youtube.com/watch?v=IS3ZYysA7_A&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=11' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/IS3ZYysA7_A/mqdefault.jpg' alt='Estructura de HTML ¡Crea tu primera página web!' />
+</a>
