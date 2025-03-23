@@ -21,32 +21,6 @@ Acá volcare todo lo que pueda sobre el tema del diseño web, todo lo que aprend
 ## [Details and Summary](https://github.com/GNUXDAR/frontend-design/wiki/Details-and-Summary)
 ## [Dialog](https://github.com/GNUXDAR/frontend-design/wiki/Dialog)
 ## [Credits](https://github.com/GNUXDAR/frontend-design/wiki/Credits) 
-![image](https://github.com/GNUXDAR/frontend-design/assets/6179849/c979a8cb-1565-4d5b-ac81-4ed50cb6a726)
-
-# CSS
-## [The Box Model](https://github.com/GNUXDAR/frontend-design/wiki/Box-Model)
-## [Selectors](https://github.com/GNUXDAR/frontend-design/wiki/Selectors)
-## [Cascade](https://github.com/GNUXDAR/frontend-design/wiki/Cascade)
-## [Specificity](https://github.com/GNUXDAR/frontend-design/wiki/Specificity)
-## Inheritance
-## Color
-## Sizing Units
-## Layout
-## Flexbox
-## Grid
-## Logical Properties
-## Spacing
-## Pseudo Elements
-## Pseudo Selectors
-## Shadows
-## Focus
-## Z-Index and Stacking Context
-## Functions
-## Gradients
-## Animation
-## Filters
-## Blend Modes
-## Lists
 
 ### 📹 Vídeos en mi [canal de Youtube](https://youtube.com/gnuxdar?sub_confirmation=1) 📹 
 
@@ -74,3 +48,29 @@ Acá volcare todo lo que pueda sobre el tema del diseño web, todo lo que aprend
 <a href='https://www.youtube.com/watch?v=IS3ZYysA7_A&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=11' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/IS3ZYysA7_A/mqdefault.jpg' alt='Estructura de HTML ¡Crea tu primera página web!' />
 </a>
+
+![image](https://github.com/GNUXDAR/frontend-design/assets/6179849/c979a8cb-1565-4d5b-ac81-4ed50cb6a726)
+# CSS
+## [The Box Model](https://github.com/GNUXDAR/frontend-design/wiki/Box-Model)
+## [Selectors](https://github.com/GNUXDAR/frontend-design/wiki/Selectors)
+## [Cascade](https://github.com/GNUXDAR/frontend-design/wiki/Cascade)
+## [Specificity](https://github.com/GNUXDAR/frontend-design/wiki/Specificity)
+## Inheritance
+## Color
+## Sizing Units
+## Layout
+## Flexbox
+## Grid
+## Logical Properties
+## Spacing
+## Pseudo Elements
+## Pseudo Selectors
+## Shadows
+## Focus
+## Z-Index and Stacking Context
+## Functions
+## Gradients
+## Animation
+## Filters
+## Blend Modes
+## Lists
