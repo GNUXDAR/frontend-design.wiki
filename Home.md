@@ -51,6 +51,9 @@ Acá volcare todo lo que pueda sobre el tema del diseño web, todo lo que aprend
 <a href='https://www.youtube.com/watch?v=vfPJPAqroMM&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=12' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/vfPJPAqroMM/mqdefault.jpg' alt='Estructura de HTML ¡Crea tu primera página web!' />
 </a>
+<a href='https://www.youtube.com/watch?v=CUdeDP2bKzA&list=PL-gvMk21wYr45cmMEcqa8-CteI-hlu-1s&index=13' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/CUdeDP2bKzA/mqdefault.jpg' alt='Estructura de HTML ¡Crea tu primera página web!' />
+</a>
 
 ![image](https://github.com/GNUXDAR/frontend-design/assets/6179849/c979a8cb-1565-4d5b-ac81-4ed50cb6a726)
 # CSS
